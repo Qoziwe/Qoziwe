@@ -1,14 +1,14 @@
 <div align="center">
   
-  # Hi there, I'm Lekim ZLavdinov
+  # Hi there, I'm Lekim Zlavdinov
   
-  ### Full-Stack & Mobile Engineer | System Architect
+  ### Full-Stack & Mobile Engineer
   
-  *Based in Almaty, Kazakhstan 🇰🇿*
+  *Based in Almaty, Kazakhstan 🇰🇿* на *From Almaty, Kazakhstan 🇰🇿 · studying in Kuala Lumpur · open to remote internships*
   
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lekim-zlavdinov-76a35a34a/)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](linkedin.com/in/lekim-zlavdinov)
   [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leka.false@gmail.com)
-  [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/qeleran)
+  [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/LekimZlavdinov)
 
   <br/>
 
